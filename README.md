@@ -31,26 +31,8 @@ This application helps businesses efficiently manage customers, inventory, and o
 
 ---
 
-## 📸 Project Screenshots
 
-### Home Page
-![Home Page](images/home.png)
 
-### Login Page
-![Login Page](images/login.png)
-
-### Admin Panel
-![Admin Panel](images/admin-panel.png)
-
-### User Panel
-![User Panel](images/user-panel.png)
-
-### Products / Inventory
-![Products](images/products.png)
-
-> **Note:** Replace the image paths with your actual screenshots later.
-
----
 
 ## ⚙️ How to Run the Project
 
